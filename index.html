@@ -360,6 +360,25 @@ footer{padding-top:10px!important}
 #fw,#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 #fw{z-index:60}#petals{z-index:20}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
+
+.dpanel.ban .vn{font-weight:700;background:linear-gradient(#fffbe8,#ffe08a 55%,#f2b843);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 #3a0610) drop-shadow(0 0 6px #ffd76a66)}
+.dpanel.ban .va2{color:#fff6e6!important;font-weight:600!important;font-style:normal;letter-spacing:.01em;text-shadow:0 1px 2px #2a0309,0 0 1px #2a0309;font-size:min(2.95vw,12.5px)!important}
+#ev-vivah .dpanel.ban .va2{font-size:min(2.85vw,12px)!important}
+#ev-vivah .dpanel.ban .vn{font-size:min(4.6vw,19px)}
+
+.endf::before,.endf::after{display:none!important}
+.endf{margin-top:-40px;position:relative;z-index:1;background:transparent!important;box-shadow:none!important}
+footer.endbg{position:relative;container-type:inline-size;aspect-ratio:1414/2000;padding:11cqw 9cqw 0!important;box-sizing:border-box;background:url(endbg-sd1.webp) center top/100% 100% no-repeat;display:flex;flex-direction:column;align-items:center;-webkit-mask-image:linear-gradient(transparent 0,rgba(0,0,0,.35) 5%,#000 13%);mask-image:linear-gradient(transparent 0,rgba(0,0,0,.35) 5%,#000 13%)}
+footer.endbg .monoimg{width:50cqw!important;margin:0 auto 1cqw}
+footer.endbg .fdate{margin-top:1cqw;width:100%;max-width:none;gap:3cqw}
+footer.endbg .fdt{font-size:6.4cqw}
+footer.endbg .fdt small{font-size:3.6cqw}
+footer.endbg .fbless{margin:4.5cqw 0 1cqw;font-size:6cqw}
+footer.endbg .fam{width:90cqw}
+footer.endbg .fam span{font-size:5.6cqw}
+
+#dates{position:relative}
+.fx.endpet{z-index:5}
 </style>
 </head>
 <body class="locked">
@@ -437,6 +456,7 @@ footer{padding-top:10px!important}
   </div>
   <div class="frame">
     <section class="sec cal" id="dates" aria-label="Wedding calendar, February 2027, with 9 and 10 February marked">
+      <div class="fx petals endpet" data-c="#e53950,#f06292,#f7a1b8,#ffd1dc" data-n="22" aria-hidden="true"></div>
       <svg class="orn" viewBox="0 0 140 18" aria-hidden="true"><path d="M0 9h54M86 9h54" stroke="currentColor"/><path d="M70 1c5 5 5 11 0 16-5-5-5-11 0-16zM60 9c5-4 10-4 10 0-5 4-10 4-10 0zm20 0c-5-4-10-4-10 0 5 4 10 4 10 0z" fill="currentColor"/></svg>
       <h2 class="script up">Save the Dates</h2>
       <div class="calcard up">
@@ -460,8 +480,9 @@ footer{padding-top:10px!important}
       </div>
     </section>
   </div>
-  <div class="frame">
-    <footer>
+  <div class="frame endf">
+    <footer class="endbg">
+      <div class="fx petals endpet" data-c="#e53950,#f06292,#f7a1b8,#ffd1dc" data-n="14" aria-hidden="true"></div>
       <img class="monoimg" src="logo-sd2.webp" alt="Sakshi and Darshan monogram">
       <div class="fdate"><span class="fl"></span><span class="fdt">9 – 10 February 2027<small>Surat</small></span><span class="fl r"></span></div>
       <p class="fbless">With love and blessings,</p>
