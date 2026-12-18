@@ -337,6 +337,16 @@ footer p{color:var(--soft)}
 .cal{padding-bottom:70px!important}
 footer{position:relative;z-index:2}
 .monoimg{width:210px!important}
+.fdate{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px auto 0;max-width:340px}
+.fdate .fl{flex:1;height:1.5px;background:linear-gradient(90deg,transparent,#c99a3c);position:relative}
+.fdate .fl.r{background:linear-gradient(270deg,transparent,#c99a3c)}
+.fdate .fl::after{content:"";position:absolute;right:-3px;top:-3px;width:7px;height:7px;background:#c99a3c;transform:rotate(45deg)}
+.fdate .fl.r::after{right:auto;left:-3px}
+.fdt{display:flex;flex-direction:column;align-items:center;font:600 21px/1.15 "Playfair Display",Georgia,serif;letter-spacing:.03em;color:#7d1a2c;white-space:nowrap}
+.fdt small{font:600 13px/1.6 "Cormorant Garamond",Georgia,serif;letter-spacing:.42em;text-transform:uppercase;color:#a87b2f;margin-right:-.42em}
+footer .fbless{margin:22px 0 6px;font:italic 500 21px/1.2 "Playfair Display",Georgia,serif;color:#8a5a3c}
+.fam{width:min(96%,390px);margin:0 auto;aspect-ratio:744/222;display:flex;align-items:center;justify-content:center;padding:0 16%;background:url(banner-sd1.webp) center/100% 100% no-repeat;filter:drop-shadow(0 8px 14px #5a0f1f40)}
+.fam span{font:italic 600 min(5vw,21px)/1.22 "Playfair Display",Georgia,serif;background:linear-gradient(#fff3cc,#e8b95c 70%,#d9a441);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
 footer{padding-top:10px!important}
 
 /* music */
@@ -401,7 +411,7 @@ footer{padding-top:10px!important}
       <a class="mapbadge" href="https://www.google.com/maps/search/?api=1&amp;query=Meridian+Hall%2C+Exult+Shoppers%2C+Siddhi+Vinayak+Temple%2C+Vesu%2C+Surat%2C+Gujarat" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" style="left:90%;top:76.5%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Map</b></a>
     </section>
     <section class="film" id="ev-baraat" aria-label="Darshan ki Baraat, Wednesday 10 February 2027, Baraat welcome 6:15 PM at Rajgharanaa Lawn, Dumas Road, Surat">
-      <video class="fv" data-src="baraat-sd1.mp4" poster="baraat-poster-sd1.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="baraat-sd2.mp4" poster="baraat-poster-sd2.webp" muted playsinline preload="none"></video>
       <div class="fx petals" data-c="#c8102e,#f06292,#f7a1b8,#ffcf3a" data-n="16" aria-hidden="true"></div>
       <a class="venue dpanel fancy ban up" href="https://www.google.com/maps/search/?api=1&amp;query=Rajgharanaa+Lawn%2C+Y.P.D.+Dome%2C+Opposite+Airport%2C+Dumas+Road%2C+Surat%2C+Gujarat" target="_blank" rel="noopener" aria-label="Baraat welcome 6:15 PM, Wednesday 10 February 2027. Directions to Rajgharanaa Lawn, Dumas Road, Surat">
         <span class="bn">
@@ -413,7 +423,7 @@ footer{padding-top:10px!important}
       </a>
     </section>
     <section class="film" id="ev-vivah" aria-label="Shubh Vivah, Wednesday 10 February 2027, dinner 7:00 PM onwards, wedding ceremony 8:30 PM. Rajgharanaa Lawn, beside Y.P.D. Dome, opposite Airport, Dumas Road, Surat">
-      <video class="fv" loop data-src="vivah-sd1.mp4" poster="vivah-poster-sd1.webp" muted playsinline preload="none"></video>
+      <video class="fv" loop data-src="vivah-sd2.mp4" poster="vivah-poster-sd2.webp" muted playsinline preload="none"></video>
       <a class="venue dpanel fancy ban up" href="https://www.google.com/maps/search/?api=1&amp;query=Rajgharanaa+Lawn%2C+Y.P.D.+Dome%2C+Opposite+Airport%2C+Dumas+Road%2C+Surat%2C+Gujarat" target="_blank" rel="noopener" aria-label="Dinner 7:00 PM onwards, wedding ceremony 8:30 PM, Wednesday 10 February 2027. Directions to Rajgharanaa Lawn, beside Y.P.D. Dome, opposite Airport, Dumas Road, Surat">
         <span class="bn">
         <span class="dt">Wednesday, 10<sup>th</sup> February 2027</span>
@@ -453,8 +463,9 @@ footer{padding-top:10px!important}
   <div class="frame">
     <footer>
       <img class="monoimg" src="logo-sd2.webp" alt="Sakshi and Darshan monogram">
-      <p>9 – 10 February 2027 · Surat</p>
-      <p style="margin-top:10px;font-style:italic">With love and blessings,<br>Vohera Kanchanben Kanakkumar Parivar</p>
+      <div class="fdate"><span class="fl"></span><span class="fdt">9 – 10 February 2027<small>Surat</small></span><span class="fl r"></span></div>
+      <p class="fbless">With love and blessings,</p>
+      <div class="fam"><span>Vohera Kanchanben<br>Kanakkumar Parivar</span></div>
     </footer>
   </div>
 </main>
